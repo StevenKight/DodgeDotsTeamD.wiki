@@ -1,9 +1,9 @@
 # Welcome to the DodgeDotsTeamD wiki!
 
 ## Summary:
-### This project was based around learning and utilizing the C# programming language as well as learning more about good practices in coding.
+This project was based around learning and utilizing the C# programming language as well as learning more about good practices in coding.
 
-#### The work was divided between Jeffrey Emekwue and Steven Kight
+The work was divided between Jeffrey Emekwue and Steven Kight
 
 ### Jeffrey Emekwue implemented and worked on:
 * Refactoring assignment 2
