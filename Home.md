@@ -12,9 +12,9 @@
 * Implementing sound effects into the game
 * Implementing a scoring mechanism
 
-#### Steven Kight implemented and worked on:
-* Refactoring assignment 2
-* Designing a UI system for the game
-* Implementing a power-up system
-* Implemented a level system
-* Implementing a high scoreboard
+#### [Steven Kight implemented and worked on:](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Steven-Kight's-Work#steven-kights-work-within-the-game)
+* [Refactoring assignment 2](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Steven-Kight's-Work#refactoring-assignment-2)
+* [Designing a UI system for the game](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Steven-Kight's-Work#designing-a-ui-system-for-the-game)
+* [Implemented a level system](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Steven-Kight's-Work#implemented-a-level-system)
+* [Implementing a power-up system](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Steven-Kight's-Work#implemented-a-level-system)
+* [Implementing a high scoreboard](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Steven-Kight's-Work#implementing-a-high-scoreboard)
