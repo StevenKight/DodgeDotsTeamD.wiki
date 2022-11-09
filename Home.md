@@ -7,7 +7,7 @@ The work was divided between Jeffrey Emekwue and Steven Kight
 
 ### Jeffrey Emekwue implemented and worked on:
 * Refactoring assignment 2
-* Improving on player movement capabilities
+* [Refactoring iteration 2](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Jeffrey-Emekwue's-Work#refactoring-from-iteration-2)
 * Implementing a lives system for the player
 * Implementing sound effects into the game
 * Implementing a scoring mechanism
