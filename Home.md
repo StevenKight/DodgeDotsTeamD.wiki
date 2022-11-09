@@ -5,7 +5,7 @@ This project was based around learning and utilizing the C# programming language
 
 The work was divided between Jeffrey Emekwue and Steven Kight
 
-### Jeffrey Emekwue implemented and worked on:
+### [Jeffrey Emekwue implemented and worked on](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Jeffrey-Emekwue's-Work#jeffrey-emekwues-work-within-the-game):
 * [Refactoring from iteration 2](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Jeffrey-Emekwue's-Work#refactoring-from-iteration-2)
 * [Player Actions Upgrade](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Jeffrey-Emekwue's-Work#player-actions-upgrade)
 * [Point Sprite and Object functionality](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Jeffrey-Emekwue's-Work#point-sprite-and-object-functionality)
