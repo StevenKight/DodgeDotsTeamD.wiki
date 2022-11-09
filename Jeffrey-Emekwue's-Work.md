@@ -27,7 +27,7 @@ Jeffrey Emekwue created an AudioPlayer class in order to handle playing sounds.
 ## Scoring System
 Jeffrey Emekwue added the scoring system and UI element for the game. The score UI value increments by the last hit point amount.
 
-## Implementing a lives system for the player
+## Implementing Lives System for the player
 Jeffrey Emekwue added the player lives system and UI element for the game. The lives UI value decrements by 1 each time the player dies.
 
 
