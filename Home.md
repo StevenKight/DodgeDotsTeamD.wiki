@@ -8,7 +8,7 @@ The work was divided between Jeffrey Emekwue and Steven Kight
 ### Jeffrey Emekwue implemented and worked on:
 * [Refactoring from iteration 2](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Jeffrey-Emekwue's-Work#refactoring-from-iteration-2)
 * [Player Actions Upgrade](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Jeffrey-Emekwue's-Work#player-actions-upgrade)
-* Implementing sound effects into the game
+* [Point Sprite and Object functionality](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Jeffrey-Emekwue's-Work#point-sprite-and-object-functionality)
 * Implementing a scoring mechanism
 
 ### [Steven Kight implemented and worked on:](https://github.com/StevenKight/DodgeDotsTeamD/wiki/Steven-Kight's-Work#steven-kights-work-within-the-game)
