@@ -7,6 +7,8 @@
 ## Player Actions Upgrade
 Jeffrey Emekwue added KeyDown and KeyUp Flags to allow multiple inputs to be handled simultaneously.
 * This feature allows for diagonal player movement and color swap while in movement.
+<br /><br />![PlayerActions](https://user-images.githubusercontent.com/115918311/200961512-a7f1dd8e-2c5f-4ede-aed1-98fb7e33815b.gif)
+
 
 ## Point Sprite and Object functionality
 Jeffrey Emekwue created the Point Object system and Sprites
